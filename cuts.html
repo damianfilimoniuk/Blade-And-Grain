@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Cuts — Blade &amp; Grain Barbershop</title>
+  <meta
+    name="description"
+    content="Explore a minimalistic portfolio of recent haircuts, skin fades, and beard trims."
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Blade and Grain Barbershop home">
+        <span class="brand-mark" aria-hidden="true">&#9986;</span>
+        <span class="brand-text">Blade &amp; Grain</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-controls="primary-nav"
+        aria-expanded="false"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Main Page</a></li>
+          <li><a href="cuts.html" aria-current="page">My Cuts</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-intro" aria-labelledby="cuts-heading">
+      <div class="container">
+        <p class="hero-eyebrow">Portfolio</p>
+        <h1 id="cuts-heading">My Cuts</h1>
+        <p class="page-lead">A curated selection of fades, textured crops, and beard work.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Haircut gallery">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter cuts by category">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">
+            All
+          </button>
+          <button type="button" class="filter-btn" data-filter="fade" aria-pressed="false">
+            Fades
+          </button>
+          <button type="button" class="filter-btn" data-filter="classic" aria-pressed="false">
+            Classic
+          </button>
+          <button type="button" class="filter-btn" data-filter="beard" aria-pressed="false">
+            Beards
+          </button>
+        </div>
+
+        <div class="cuts-grid">
+          <article class="cut-card reveal" data-category="fade">
+            <img
+              src="images/low-taper-fade.jpg"
+              alt="Clean low taper fade haircut with natural textured hair on top"
+              class="cut-photo"
+              loading="lazy"
+            />
+            <div class="cut-info">
+              <h2>Low Taper Fade</h2>
+              <p>Natural texture on top with a clean, subtle taper around the ears and neckline.</p>
+            </div>
+          </article>
+
+          <article class="cut-card reveal delay-1" data-category="classic">
+            <img
+              src="images/scissor-side-part.jpg"
+              alt="Classic scissor side part men's haircut neatly styled in a barbershop chair"
+              class="cut-photo"
+              loading="lazy"
+            />
+            <div class="cut-info">
+              <h2>Classic Scissor Side Part</h2>
+              <p>Full scissor cut shaped for effortless volume and a timeless office-to-weekend silhouette.</p>
+            </div>
+          </article>
+
+          <article class="cut-card reveal delay-2" data-category="fade">
+            <img
+              src="images/textured-crop.jpg"
+              alt="Textured crop fringe paired with a crisp mid skin fade"
+              class="cut-photo"
+              loading="lazy"
+            />
+            <div class="cut-info">
+              <h2>Textured Crop &amp; Skin Fade</h2>
+              <p>Crisp mid skin fade paired with a choppy matte fringe.</p>
+            </div>
+          </article>
+
+          <article class="cut-card reveal" data-category="beard">
+            <img
+              src="images/structured-beard.jpg"
+              alt="Close-up of a structured sculpted beard with sharp cheek lines and tapered sideburns"
+              class="cut-photo"
+              loading="lazy"
+            />
+            <div class="cut-info">
+              <h2>Structured Beard Sculpt</h2>
+              <p>Sharp cheek lines and balanced taper blending seamlessly into the sideburns.</p>
+            </div>
+          </article>
+
+          <article class="cut-card reveal delay-1" data-category="classic">
+            <img
+              src="images/executive-contour.jpg"
+              alt="Executive contour classic men's haircut with neatly tapered back and sides"
+              class="cut-photo"
+              loading="lazy"
+            />
+            <div class="cut-info">
+              <h2>Executive Contour</h2>
+              <p>Neat, tapered back and sides with natural weight kept on top for easy brushing.</p>
+            </div>
+          </article>
+
+          <article class="cut-card reveal delay-2" data-category="beard">
+            <img
+              src="images/full-beard.jpg"
+              alt="Well-groomed full beard with a clean underside shape after a hot towel trim"
+              class="cut-photo"
+              loading="lazy"
+            />
+            <div class="cut-info">
+              <h2>Full Beard &amp; Hot Towel</h2>
+              <p>Length retention with clean underside shaping and soothing oil finish.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Blade &amp; Grain Barbershop. All rights reserved.</p>
+      <nav aria-label="Footer navigation">
+        <a href="index.html">Main Page</a>
+        <a href="cuts.html">My Cuts</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

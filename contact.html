@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Blade &amp; Grain Barbershop</title>
+  <meta
+    name="description"
+    content="Opening hours, location, and contact details for Blade & Grain Barbershop."
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Blade and Grain Barbershop home">
+        <span class="brand-mark" aria-hidden="true">&#9986;</span>
+        <span class="brand-text">Blade &amp; Grain</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-controls="primary-nav"
+        aria-expanded="false"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Main Page</a></li>
+          <li><a href="cuts.html">My Cuts</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-intro" aria-labelledby="contact-heading">
+      <div class="container">
+        <p class="hero-eyebrow">Get in Touch</p>
+        <h1 id="contact-heading">Contact</h1>
+        <p class="page-lead">Stop by, give a call, or send a quick message.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Barbershop contact details">
+      <div class="container">
+        <div class="contact-grid">
+          <article class="contact-card reveal">
+            <h2>Location</h2>
+            <address>
+              Blade &amp; Grain Barbershop<br />
+              ul. Złota 13<br />
+              15-427 Białystok, Poland
+            </address>
+          </article>
+
+          <article class="contact-card reveal delay-1">
+            <h2>Direct Contact</h2>
+            <p>
+              <strong>Phone:</strong>
+              <a href="tel:+48500123456">+48 123 456 789</a>
+            </p>
+            <p>
+              <strong>Email:</strong>
+              <a href="mailto:hello@bladeandgrain.pl">hello@bladeandgrain.pl</a>
+            </p>
+          </article>
+
+          <article class="contact-card reveal delay-2">
+            <h2>Opening Hours</h2>
+            <dl class="hours-list">
+              <div><dt>Mon &ndash; Fri</dt><dd>09:00 &ndash; 19:00</dd></div>
+              <div><dt>Saturday</dt><dd>09:00 &ndash; 15:00</dd></div>
+              <div><dt>Sunday</dt><dd>Closed</dd></div>
+            </dl>
+          </article>
+        </div>
+
+        <div class="contact-cta">
+          <p>Have a question about a style or beard trim?</p>
+          <a href="index.html#ask-question" class="btn btn-primary">Ask a Question on Main Page</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Blade &amp; Grain Barbershop. All rights reserved.</p>
+      <nav aria-label="Footer navigation">
+        <a href="index.html">Main Page</a>
+        <a href="cuts.html">My Cuts</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blade &amp; Grain Barbershop — Classic Cuts &amp; Grooming</title>
+    <meta
+      name="description"
+      content="Local barbershop offering classic haircuts, skin fades, beard trims, and hot towel shaves. Accessible, responsive, and welcoming."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a
+          href="index.html"
+          class="brand"
+          aria-label="Blade and Grain Barbershop home"
+        >
+          <span class="brand-mark" aria-hidden="true">&#9986;</span>
+          <span class="brand-text">Blade &amp; Grain</span>
+        </a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-controls="primary-nav"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+
+        <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html" aria-current="page">Main Page</a></li>
+            <li><a href="cuts.html">My Cuts</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="container hero-content">
+          <p class="hero-eyebrow reveal">
+            Traditional Craft &bull; Modern Style
+          </p>
+          <h1 id="hero-heading" class="reveal delay-1">
+            Sharp Cuts, Timeless Confidence
+          </h1>
+          <p class="hero-lead reveal delay-2">
+            Precision fades, classic scissor work, and tailored beard grooming
+            in a relaxed neighborhood chair.
+          </p>
+          <div class="hero-actions reveal delay-3">
+            <a href="#services" class="btn btn-primary">Explore Services</a>
+            <a href="cuts.html" class="btn btn-secondary">View My Cuts</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section id="services" class="section" aria-labelledby="services-heading">
+        <div class="container">
+          <div class="section-header">
+            <h2 id="services-heading">Barbershop Services</h2>
+            <p class="section-subtitle">
+              Every appointment includes a consultation, hot towel finish, and
+              styling advice.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card reveal">
+              <h3>Classic Haircut</h3>
+              <p class="service-desc">
+                Tailored scissor or clipper cut finished with a straight-razor
+                neck shave and light styling.
+              </p>
+              <p class="service-meta">
+                <span class="service-time">40 min</span>
+                <span class="service-price">80 PLN</span>
+              </p>
+            </article>
+
+            <article class="service-card reveal delay-1">
+              <h3>Skin Fade</h3>
+              <p class="service-desc">
+                Seamless zero fade blended cleanly into your preferred top
+                length with crisp lineup detailing.
+              </p>
+              <p class="service-meta">
+                <span class="service-time">45 min</span>
+                <span class="service-price">90 PLN</span>
+              </p>
+            </article>
+
+            <article class="service-card reveal delay-2">
+              <h3>Beard Trim &amp; Shape</h3>
+              <p class="service-desc">
+                Structured sculpting, symmetrical cheek and neckline razor
+                edges, and nourishing beard oil.
+              </p>
+              <p class="service-meta">
+                <span class="service-time">25 min</span>
+                <span class="service-price">55 PLN</span>
+              </p>
+            </article>
+
+            <article class="service-card reveal delay-3">
+              <h3>Cut &amp; Beard Combo</h3>
+              <p class="service-desc">
+                Complete haircut and beard shaping with a relaxing warm towel
+                compress.
+              </p>
+              <p class="service-meta">
+                <span class="service-time">65 min</span>
+                <span class="service-price">125 PLN</span>
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials Carousel Section -->
+      <section
+        class="section section-alt"
+        aria-labelledby="testimonials-heading"
+      >
+        <div class="container">
+          <div class="section-header">
+            <h2 id="testimonials-heading">What Clients Say</h2>
+            <p class="section-subtitle">
+              Honest words from regulars who sit in the chair every month.
+            </p>
+          </div>
+          <div
+            class="carousel"
+            role="region"
+            aria-roledescription="carousel"
+            aria-label="Client testimonials"
+          >
+            <div
+              class="carousel-track"
+              id="testimonial-track"
+              aria-live="polite"
+            >
+              <blockquote
+                class="testimonial-slide is-active"
+                id="testimonial-panel-1"
+                role="tabpanel"
+                aria-labelledby="testimonial-tab-1"
+                data-index="0"
+              >
+                <p class="testimonial-quote">
+                  “Best skin fade I have had in years. Consistent attention to
+                  detail every single visit and a great atmosphere.”
+                </p>
+                <footer class="testimonial-author">
+                  — Tomasz K., Regular since 2023
+                </footer>
+              </blockquote>
+
+              <blockquote
+                class="testimonial-slide"
+                id="testimonial-panel-2"
+                role="tabpanel"
+                aria-labelledby="testimonial-tab-2"
+                data-index="1"
+                hidden
+              >
+                <p class="testimonial-quote">
+                  “Finally found someone who listens before picking up the
+                  clippers. My beard has never looked sharper.”
+                </p>
+                <footer class="testimonial-author">
+                  — Michał W., Regular since 2024
+                </footer>
+              </blockquote>
+
+              <blockquote
+                class="testimonial-slide"
+                id="testimonial-panel-3"
+                role="tabpanel"
+                aria-labelledby="testimonial-tab-3"
+                data-index="2"
+                hidden
+              >
+                <p class="testimonial-quote">
+                  “Clean shop, relaxed vibe, zero rush. Always leave feeling
+                  refreshed and ready for the week.”
+                </p>
+                <footer class="testimonial-author">
+                  — Piotr S., Regular since 2022
+                </footer>
+              </blockquote>
+            </div>
+
+            <div class="carousel-controls">
+              <button
+                type="button"
+                class="carousel-btn"
+                id="prev-slide"
+                aria-label="Previous testimonial"
+              >
+                ← Prev
+              </button>
+              <div
+                class="carousel-dots"
+                role="tablist"
+                aria-label="Choose a testimonial"
+              >
+                <button
+                  type="button"
+                  class="dot is-active"
+                  id="testimonial-tab-1"
+                  role="tab"
+                  aria-selected="true"
+                  aria-controls="testimonial-panel-1"
+                  aria-label="Show testimonial 1"
+                  data-slide="0"
+                ></button>
+                <button
+                  type="button"
+                  class="dot"
+                  id="testimonial-tab-2"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="testimonial-panel-2"
+                  aria-label="Show testimonial 2"
+                  data-slide="1"
+                ></button>
+                <button
+                  type="button"
+                  class="dot"
+                  id="testimonial-tab-3"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="testimonial-panel-3"
+                  aria-label="Show testimonial 3"
+                  data-slide="2"
+                ></button>
+              </div>
+              <button
+                type="button"
+                class="carousel-btn"
+                id="next-slide"
+                aria-label="Next testimonial"
+              >
+                Next →
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ask a Question Form -->
+      <section
+        id="ask-question"
+        class="section"
+        aria-labelledby="question-heading"
+      >
+        <div class="container narrow">
+          <div class="section-header">
+            <h2 id="question-heading">Ask a Question</h2>
+            <p class="section-subtitle">
+              Not sure which cut fits your hair type? Send a quick message
+              below.
+            </p>
+          </div>
+
+          <form id="question-form" class="contact-form" novalidate>
+            <div class="form-group">
+              <label for="client-name"
+                >Your Name <span aria-hidden="true">*</span></label
+              >
+              <input
+                type="text"
+                id="client-name"
+                name="name"
+                required
+                autocomplete="name"
+                placeholder="e.g., Adam Nowak"
+                aria-describedby="name-error"
+              />
+              <p class="field-error" id="name-error" role="alert"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="client-email"
+                >Email Address <span aria-hidden="true">*</span></label
+              >
+              <input
+                type="email"
+                id="client-email"
+                name="email"
+                required
+                autocomplete="email"
+                placeholder="adam@example.com"
+                aria-describedby="email-error"
+              />
+              <p class="field-error" id="email-error" role="alert"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="client-message"
+                >Your Question <span aria-hidden="true">*</span></label
+              >
+              <textarea
+                id="client-message"
+                name="message"
+                rows="4"
+                required
+                placeholder="Ask about styles, hair length, availability..."
+                aria-describedby="message-error"
+              ></textarea>
+              <p class="field-error" id="message-error" role="alert"></p>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Question
+            </button>
+            <p
+              id="form-status"
+              class="form-status"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; 2026 Blade &amp; Grain Barbershop. All rights reserved.</p>
+        <nav aria-label="Footer navigation">
+          <a href="index.html">Main Page</a>
+          <a href="cuts.html">My Cuts</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
